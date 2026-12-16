@@ -5,7 +5,7 @@ description: Build a visual progress report for one client of the trainer's Agor
 
 # Client report
 
-Turns `get_client_activity` into a one-page HTML report the trainer can read before a check-in. The page is a fixed template (`assets/report.html`) that draws every number and chart itself; your part is to fetch the right data and write the coach's read that sits on top.
+Turns `get_client_activity` into a one-page HTML report the trainer can read before a check-in. The page is a fixed template (`references/report-template.md`) that draws every number and chart itself; your part is to fetch the right data and write the coach's read that sits on top.
 
 ## 1. Find the client
 
@@ -59,13 +59,7 @@ The template has two placeholders, `__REPORT_DATA__` and `__COACH_NOTES__`, each
 - In both, write every `</` as `<\/` so text from the data cannot close the script element.
 - Change nothing else in the template: its layout, colours and charts are deliberate, and it works offline with no external scripts or fonts.
 
-If you can run code, save the two JSON objects to files and run:
-
-```
-python3 scripts/build_report.py data.json notes.json client-report.html
-```
-
-which does the substitution and escaping and checks the data is a `get_client_activity` result. Otherwise read `assets/report.html` and do the substitution yourself.
+Read `references/report-template.md` and copy the HTML inside its fence, from `<!DOCTYPE html>` to `</html>`, with the two placeholders filled in. Before using the result, check that both placeholders are gone and that the tool's result went in whole, with its `client` and `period` fields.
 
 Show the result as an HTML artifact titled with the client's name and the period (for example "Ana Ruiz — Nov 8 to Dec 7"). Where there are no artifacts, save it as `<client-name>-<from>-<to>.html` and give the trainer the path.
 

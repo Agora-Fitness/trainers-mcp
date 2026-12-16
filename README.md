@@ -21,11 +21,11 @@ An Agora trainer account is required.
 | `list_clients` | Clients of your coaches, with last activity |
 | `get_client_activity` | One client's training adherence, strength trends, how they felt in sessions, nutrition against their plan, weight against their goal, and coach conversations over a period |
 
-**Skill.** `client-report` tells Claude how to turn `get_client_activity` into a one-page visual progress report with a short coach's read, ready for a client check-in. It includes a short Python script, `scripts/build_report.py`, that Claude runs to fill the report template (`assets/report.html`) with the tool's result. The script only reads the template and the data Claude gives it and writes one HTML file. It makes no network calls, and the report loads nothing from the internet.
+**Skill.** `client-report` tells Claude how to turn `get_client_activity` into a one-page visual progress report with a short coach's read, ready for a client check-in. Claude fills a fixed HTML template (`references/report-template.md`) with the tool's result. The plugin contains no scripts, and the report loads nothing from the internet.
 
 ## Data and privacy
 
-- Claude calls the Agora server above, and nothing else, over HTTPS. The only code the plugin runs is the report script described above, which works offline.
+- Claude calls the Agora server above, and nothing else, over HTTPS. The plugin runs no code on your computer.
 - It only reads clients subscribed to coaches you own or are on the team of. It never changes anything in Agora and never sends anything to your clients.
 - What it returns is your clients' personal health information. Share it only with the client, or with people the client agreed to.
 - Privacy policy: https://agora.fitness/privacy. Terms: https://agora.fitness/terms.

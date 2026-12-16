@@ -1,3 +1,8 @@
+# Report template
+
+The complete HTML page for the client report. Copy everything inside the fence below, from `<!DOCTYPE html>` to `</html>`, and fill in the two placeholders as SKILL.md step 4 says. Change nothing else.
+
+````html
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -323,3 +328,4 @@ document.title=name+" · "+dl(P.from)+" – "+dl(P.to);
 </script>
 </body>
 </html>
+````
