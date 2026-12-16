@@ -1,0 +1,11 @@
+{
+  "name": "agora-fitness-trainers",
+  "displayName": "Agora Fitness for Trainers",
+  "version": "0.1.0",
+  "description": "See the clients of your Agora coaches and how each one is doing: training adherence, strength trends, nutrition against plan, weight, and what they told their coach, with a visual report for check-ins.",
+  "author": { "name": "Agora Fitness", "email": "hello@agora.fitness", "url": "https://agora.fitness" },
+  "homepage": "https://agora.fitness",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://agora.fitness/privacy",
+  "keywords": ["fitness", "coaching", "personal training", "nutrition", "client reports"]
+}

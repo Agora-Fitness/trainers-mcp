@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "agora-fitness-trainers": {
+      "type": "http",
+      "url": "https://trainer-mcp.agora.fitness/mcp"
+    }
+  }
+}
