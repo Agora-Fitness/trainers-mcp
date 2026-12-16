@@ -13,7 +13,7 @@ An Agora trainer account is required.
 
 ## What's in the plugin
 
-**MCP server.** `.mcp.json` connects Claude to Agora's remote MCP server at `https://trainer-mcp.agora.fitness/mcp`. You sign in with OAuth: Agora emails you a sign-in code. Every tool is read-only:
+**MCP server.** The plugin connects Claude to Agora's remote MCP server at `https://trainer-mcp.agora.fitness/mcp`. You sign in with OAuth: Agora emails you a sign-in code. Every tool is read-only:
 
 | Tool | What it returns |
 |---|---|

@@ -134,7 +134,10 @@ var L=LABELS[lang]||LABELS.en;
 function t(k){return L[k]||LABELS.en[k]||k}
 document.documentElement.lang=lang;
 
-function esc(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
+// Escaped text only ever goes between tags, never into an attribute: the
+// browser's own text escaping is enough.
+var escBox=document.createElement("div");
+function esc(s){escBox.textContent=s==null?"":String(s);return escBox.innerHTML}
 var nf=new Intl.NumberFormat(lang,{maximumFractionDigits:1});
 function num(v){return v==null||isNaN(v)?"–":nf.format(v)}
 function signed(v){return v==null?"–":(v>0?"+":"")+nf.format(v)}
